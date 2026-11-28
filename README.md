@@ -4,7 +4,7 @@ Do not test systems you do not own or have explicit written permission to test.
 
 <h1>Overview</h1>
 
-EternalRomance is an RCE (Remote Code Execution) exploit against the legacy SMBv1 protocol, patched by Microsoft in bulletin MS17-070. It abuses a type of confusion between WriteAndX and Transaction requests, paired with an SMB info-disclosure bug. 
+EternalRomance is an RCE (Remote Code Execution) exploit against the legacy SMBv1 protocol, patched by Microsoft in bulletin MS17-010. It abuses a type of confusion between WriteAndX and Transaction requests, paired with an SMB info-disclosure bug. 
 
 <h1>Proof of Concept</h1>
 
