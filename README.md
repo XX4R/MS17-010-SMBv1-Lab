@@ -8,9 +8,9 @@ EternalRomance is an RCE (Remote Code Execution) exploit against the legacy SMBv
 
 <h1>Proof of Concept</h1>
 
-When you have a target, the first thing to do is plan out your attack. Enumeration > Preparation > Exploitation > Privilege Escalation > Post-Exploitation. Enumeration allows you to discover what ports are open and what type of services are running. In the picture, I am using NMAP. NMAP is a network analysis and security auditing tool. It's designed to scan and identify which hosts are available on the network. My go to scan is: **nmap -sV -sC -p- -Pn {IP}** 
+When you have a target, the first thing to do is plan out your attack. Enumeration > Preparation > Exploitation > Privilege Escalation > Post-Exploitation. Enumeration allows you to discover what ports are open and what type of services are running. In the picture, I am using NMAP. NMAP is a network analysis and security auditing tool. It's designed to scan and identify which hosts are available on the network. My go to scan is: `nmap -sV -sC -p- -Pn {IP}`
 
-**-sV** enables service version detection, **-sC** executes the default Nmap Scripting Engine, which perform safe checks **-p-** scans all ports. 
+`-sV` enables service version detection, `-sC` executes the default Nmap Scripting Engine, which perform safe checks `-p-` scans all ports. 
 
 I found the Windows machine was on Windows Server 2016 Standard 6.3 which prompted me to Google if this version had any exploits and to my surprise, it was vulnerable to EternalRomance. 
 
